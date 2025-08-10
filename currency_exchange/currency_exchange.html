@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<h1>Currency Exchange</h1>
+
+
+
+<div class="container">
+
+<input  placeholder="Enter Amount" id="num">
+
+
+
+<div class="dropdown">
+    <div class="from">
+        <p>FROM</p>
+         <img src="https://flagsapi.com/IN/flat/64.png">
+        <select id="from">
+            <option>INR</option>
+            <option>USD</option>
+            <option>AUD</option>
+            <option>EUR</option>
+            <option>JPY</option>
+        </select>
+    </div>
+
+    <div class="to">
+        <p>TO</p>
+        <img src="https://flagsapi.com/US/flat/64.png">
+        <select id="to">
+            <option>USD</option>
+            <option>INR</option>
+            <option>AUD</option>
+            <option>EUR</option>
+            <option>JPY</option>
+        </select>
+    </div>
+</div>
+
+<button onclick="convert()">Get The Exchange</button>
+
+<div id="result">result is :</div>
+
+</div>
+
+
+<script src="codes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
